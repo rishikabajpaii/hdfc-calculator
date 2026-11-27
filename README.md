@@ -14,4 +14,4 @@ python calculator.py
 ```
 
 ## Author
-Rishika Bajpai
+Rishika Bajpai (GitHub: @rishikabajpaii)
