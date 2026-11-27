@@ -14,4 +14,4 @@ python calculator.py
 ```
 
 ## Author
-Rishika Bajpai (GitHub: @rishikabajpaii)
+Rishika Bajpai (GitHub: @rishikabajpaii) — released under the MIT License
